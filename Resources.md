@@ -4,6 +4,6 @@
 * [Using Unity with VR](https://unity3d.com/learn/tutorials/topics/virtual-reality/vr-overview) is technically written for the Oculus Rift, but it is noted that the content should be the same
     * Important take-away is that the two-camera view is taken care of by Unity, so a single camera angle will suffice for accurate depth perception while wearing the VR headset
 * [MapBox Page for Unity Development](https://www.mapbox.com/unity-sdk/) has all the documentation needed to get started with MapBox.
-
+* [Free 3D Models](https://www.turbosquid.com/Search/3D-Models/free) Free 3D models. If you make an account you can start downloading model files.
 
 Please feel free to add more useful links as you encounter them!
