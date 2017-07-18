@@ -1,3 +1,5 @@
+Follow the top-rated answer at [this link](https://stackoverflow.com/questions/21573405/how-to-prepare-a-unity-project-for-git) to make your Unity version-control friendly!
+
 
 * [Unity Reference for Scripts](https://docs.unity3d.com/Manual/CreatingAndUsingScripts.html) gives a good overview of using scripts in Unity
 * [Unity-Sponsored Tutorials](https://unity3d.com/learn/tutorials/) have been very helpful in starting to learn Unity from square one
